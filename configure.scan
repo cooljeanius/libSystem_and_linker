@@ -1,9 +1,9 @@
 #                                               -*- Autoconf -*-
 # Process this file with autoconf to produce a configure script.
 
-AC_PREREQ([2.69])
+AC_PREREQ([2.70])
 AC_INIT([FULL-PACKAGE-NAME], [VERSION], [BUG-REPORT-ADDRESS])
-AC_CONFIG_SRCDIR([BSDCompat.h])
+AC_CONFIG_SRCDIR([darwin_socket.c])
 AC_CONFIG_HEADERS([config.h])
 
 # Checks for programs.
@@ -13,7 +13,7 @@ AC_PROG_CC
 # Checks for libraries.
 
 # Checks for header files.
-AC_CHECK_HEADERS([arpa/inet.h fcntl.h fenv.h float.h inttypes.h langinfo.h limits.h locale.h mach/mach.h netdb.h netinet/in.h paths.h stddef.h stdint.h stdlib.h string.h strings.h sys/acl.h sys/file.h sys/ioctl.h sys/mount.h sys/param.h sys/socket.h sys/time.h syslog.h termios.h unistd.h wchar.h wctype.h])
+AC_CHECK_HEADERS([arpa/inet.h fcntl.h fenv.h inttypes.h langinfo.h mach/mach.h netdb.h netinet/in.h paths.h stdint.h strings.h sys/acl.h sys/file.h sys/ioctl.h sys/mount.h sys/param.h sys/socket.h sys/time.h syslog.h termios.h unistd.h])
 
 # Checks for typedefs, structures, and compiler characteristics.
 AC_CHECK_HEADER_STDBOOL

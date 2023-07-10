@@ -89,9 +89,10 @@ AC_CHECK_FUNCS([atexit btowc bzero dup2 endgrent endpwent fchdir \
                 strspn strstr strtol strtoul strtoull strtoumax tzset \
                 waitpid wcwidth])
 
+# Output.
 AC_OUTPUT
-
-# TODO: execute this whenever the script exits
+AC_CONFIG_COMMANDS([zz-default-99],[
 if test -d core.dir; then
-  mv core.dir core
+  mv core.dir core 2>&1 || stat core.dir
 fi
+])dnl

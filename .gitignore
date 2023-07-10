@@ -12,6 +12,7 @@ core/Compiler_RT/.DS_Store
 *.log
 *~
 *.o
+*.o.tmp
 confdefs.h
 *.status
 config.h
