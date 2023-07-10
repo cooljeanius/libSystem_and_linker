@@ -17,3 +17,7 @@ confdefs.h
 *.status
 config.h
 stamp-*
+*.xcworkspacedata
+*.xcuserstate
+*/xcuserdata/*
+*.xcuserdatad
