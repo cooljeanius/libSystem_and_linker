@@ -4,9 +4,9 @@ build/*
 build
 *.pbxuser
 *.perspectivev3
-core/.DS_Store
-core/arm_math/.DS_Store
-core/Compiler_RT/.DS_Store
+src/.DS_Store
+src/arm_math/.DS_Store
+src/Compiler_RT/.DS_Store
 *.log
 *.cache
 *.log

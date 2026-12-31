@@ -740,7 +740,7 @@
 		011AD5B51562615B00C2DCF5 /* setjmp.s */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.asm; path = setjmp.s; sourceTree = "<group>"; };
 		011AD5BA156264A000C2DCF5 /* Compat.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = Compat.c; sourceTree = "<group>"; };
 		011FDA571544868E0003A0BA /* OSThread.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = OSThread.c; sourceTree = "<group>"; };
-		011FDA591544875C0003A0BA /* LX_sched.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = LX_sched.h; path = core/LX_sched.h; sourceTree = "<group>"; };
+		011FDA591544875C0003A0BA /* LX_sched.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = LX_sched.h; path = src/LX_sched.h; sourceTree = "<group>"; };
 		011FDA5A15448FCF0003A0BA /* syscall_clone.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = syscall_clone.c; sourceTree = "<group>"; };
 		01480A60153F0EBE00552A80 /* dlmalloc.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = dlmalloc.c; sourceTree = "<group>"; };
 		01480A61153F0EBE00552A80 /* dlmalloc.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = dlmalloc.h; sourceTree = "<group>"; };
@@ -845,7 +845,7 @@
 		017A999C1577A3DF00C17AD1 /* acl_perm.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = acl_perm.c; sourceTree = "<group>"; };
 		017A999D1577A3DF00C17AD1 /* acl_translate.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = acl_translate.c; sourceTree = "<group>"; };
 		017A999E1577A3DF00C17AD1 /* acl.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = acl.c; sourceTree = "<group>"; };
-		017A99A51577A5D900C17AD1 /* mbr_stubs.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = mbr_stubs.c; path = core/mbr_stubs.c; sourceTree = "<group>"; };
+		017A99A51577A5D900C17AD1 /* mbr_stubs.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = mbr_stubs.c; path = src/mbr_stubs.c; sourceTree = "<group>"; };
 		017A99A71577A79600C17AD1 /* strmode.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = strmode.c; sourceTree = "<group>"; };
 		017A99AA1577A89F00C17AD1 /* pwcache.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = pwcache.c; sourceTree = "<group>"; };
 		017A99AC1577A9FA00C17AD1 /* xattr.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = xattr.c; sourceTree = "<group>"; };
@@ -1019,7 +1019,7 @@
 		01A7EE5A1542186700A5DE57 /* lnk_mm.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lnk_mm.h; sourceTree = "<group>"; };
 		01A7EE6E1542B4BA00A5DE57 /* lnk_image.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = lnk_image.h; sourceTree = "<group>"; };
 		01A7EE701542B59E00A5DE57 /* lnk_image.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = lnk_image.cpp; sourceTree = "<group>"; };
-		01B523431568DA23003E68E6 /* darwin_ioctl.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = darwin_ioctl.c; path = core/darwin_ioctl.c; sourceTree = "<group>"; };
+		01B523431568DA23003E68E6 /* darwin_ioctl.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; name = darwin_ioctl.c; path = src/darwin_ioctl.c; sourceTree = "<group>"; };
 		01B523471568DC6F003E68E6 /* linux_ioctl.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = linux_ioctl.h; sourceTree = "<group>"; };
 		01B8CD951548A03000A32AC0 /* LowLevelLock.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = LowLevelLock.c; sourceTree = "<group>"; };
 		01B8CD991548A90300A32AC0 /* OSUAtomic.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OSUAtomic.h; sourceTree = "<group>"; };
@@ -1031,7 +1031,7 @@
 		01B8D03F154B4F9D00A32AC0 /* mach_time.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = mach_time.c; sourceTree = "<group>"; };
 		01B8D042154B509300A32AC0 /* lnk_api.cpp */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.cpp; path = lnk_api.cpp; sourceTree = "<group>"; };
 		01B8D045154B5C4000A32AC0 /* OSInitializer.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = OSInitializer.c; sourceTree = "<group>"; };
-		01B9D090153E2CE900912822 /* syscall_compat.s */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.asm; name = syscall_compat.s; path = core/syscall_compat.s; sourceTree = "<group>"; };
+		01B9D090153E2CE900912822 /* syscall_compat.s */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.asm; name = syscall_compat.s; path = src/syscall_compat.s; sourceTree = "<group>"; };
 		01B9D0A4153F000900912822 /* chk_fail.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = chk_fail.c; sourceTree = "<group>"; };
 		01B9D0A6153F005700912822 /* memcpy_chk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = memcpy_chk.c; sourceTree = "<group>"; };
 		01B9D0A7153F005700912822 /* memmove_chk.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = memmove_chk.c; sourceTree = "<group>"; };
@@ -1291,7 +1291,7 @@
 				01F50BDF15B86890006769F0 /* cmpdi2.c */,
 			);
 			name = CompilerRT;
-			path = core/CompilerRT;
+			path = src/CompilerRT;
 			sourceTree = "<group>";
 		};
 		011AD4361559D3FD00C2DCF5 /* CompilerRT_ARM */ = {
@@ -1350,7 +1350,7 @@
 				011AD4691559D3FD00C2DCF5 /* unordsf2vfp.S */,
 			);
 			name = CompilerRT_ARM;
-			path = core/CompilerRT_ARM;
+			path = src/CompilerRT_ARM;
 			sourceTree = "<group>";
 		};
 		011AD4F51559D4BE00C2DCF5 /* OSLog */ = {
@@ -1600,7 +1600,7 @@
 				01A613941537240B00E31101 /* Linker */,
 			);
 			name = LibCore;
-			path = core;
+			path = src;
 			sourceTree = "<group>";
 		};
 		017A99961577A3CF00C17AD1 /* ACL */ = {
@@ -1682,7 +1682,7 @@
 				01A6139A15372B6600E31101 /* StringFunctions */,
 			);
 			name = LibC;
-			path = core;
+			path = src;
 			sourceTree = "<group>";
 		};
 		01A6139A15372B6600E31101 /* StringFunctions */ = {
@@ -2336,7 +2336,7 @@
 				A5584B2B15DACE2800253B92 /* arm */,
 			);
 			name = "mach-o";
-			path = "core/mach-o";
+			path = "src/mach-o";
 			sourceTree = "<group>";
 		};
 		A5584B2B15DACE2800253B92 /* arm */ = {
@@ -2353,7 +2353,7 @@
 				A5584B2E15DACE4000253B92 /* arch.h */,
 			);
 			name = arm;
-			path = core/arm;
+			path = src/arm;
 			sourceTree = "<group>";
 		};
 		A5584B2F15DACE8500253B92 /* machine */ = {
@@ -2362,7 +2362,7 @@
 				A5584B3015DACE8500253B92 /* cpu_capabilities.h */,
 			);
 			name = machine;
-			path = core/machine;
+			path = src/machine;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -2472,7 +2472,7 @@
 			dependencies = (
 			);
 			name = dyld;
-			productName = core;
+			productName = dyld;
 			productReference = 01645F6715371DFB0006A0C1 /* dyld */;
 			productType = "com.apple.product-type.tool";
 		};
